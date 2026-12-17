@@ -1,0 +1,13 @@
+{
+  "name": "kidstreet21-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@capacitor/android": "6.2.4",
+    "@capacitor/core": "6.2.4"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "6.2.4",
+    "@capacitor/assets": "3.0.5"
+  }
+}

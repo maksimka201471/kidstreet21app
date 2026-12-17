@@ -1,0 +1,10 @@
+{
+  "appId": "ru.kidstreet21.diary",
+  "appName": "Kidstreet21",
+  "webDir": "www",
+  "server": {
+    "url": "http://kidstreet4.temp.swtest.ru/",
+    "cleartext": true,
+    "errorPath": "index.html"
+  }
+}
